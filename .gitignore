@@ -1,0 +1,17 @@
+.next/
+node_modules/
+.turbo/
+.vercel/
+dist/
+out/
+coverage/
+.env
+.env.local
+.env.*
+!.env.example
+*.log
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+npm-debug.log*
+
